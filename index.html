@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Pets</title>
+    <link rel="stylesheet" href="./css/bootstrap.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+
+    <!-- Step 1: Create a header -->
+    <header class="mb-5">
+
+        <!-- Step 2: Create a container to contain three blocks -->
+        <div class="container mt-5">
+
+            <!-- Step 3: Style the buttons to appear at the right end -->
+            <div class="d-flex justify-content-end">
+
+                <!-- Steps 4 & 5: Create Dark and Light buttons -->
+                <div class="btn-group">
+                    <button class="btn btn-secondary btn-sm" data-bs-theme-value="dark">
+                        Dark
+                    </button>
+                    <button class="btn btn-light btn-sm" data-bs-theme-value="light">
+                        Light
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Step 6: Create a second block to display "Animals" -->
+            <h1 class="mb-4">Animals</h1>
+
+            <!-- Step 7: Create the third block with search box and hyperlink buttons -->
+            <div class="row">
+
+                <!-- Step 8: Create an input box for searching animals -->
+                <div class="col-md-4">
+                    <input
+                        type="text"
+                        class="form-control form-control-lg"
+                        placeholder="Search Animals"
+                    />
+                </div>
+
+                <!-- Step 9: Create a second column to contain the four hyperlink buttons -->
+                <div
+                    class="col-md-8 discussion-menu d-flex justify-content-end align-items-center"
+                >
+
+                    <!-- Step 10: Create the navigation hyperlink buttons -->
+                    <ul class="nav">
+                        <li class="nav-itm">
+                            <a href="#" class="nav-link">Adaptations</a>
+                        </li>
+                        <li class="nav-itm">
+                            <a href="#" class="nav-link text-bg-primary rounded-3"
+                                >Behavior</a
+                            >
+                        </li>
+                        <li class="nav-itm">
+                            <a href="#" class="nav-link">Conservation</a>
+                        </li>
+                        <li class="nav-itm">
+                            <a href="#" class="nav-link">Diversity</a>
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- Step 11: Create a new row to contain three columns -->
+    <div class="container">
+
+        <!--row 1-->
+        <div class="row">
+
+            <div class="col-md-4">
+                <div class="card mb-3">
+                    <div class="d-flex gap-3">
+
+                        <!-- Step 12: Add a picture path to each card -->
+                        <img
+                            src="./pics/penguins.jpg"
+                            alt=""
+                            class="img-fluid rounded-circle picture-size"
+                        />
+
+                    </div>
+                </div>
+            </div>
+
+            <!---->
+
+            <div class="col-md-4">
+                <div class="card mb-3">
+                    <div class="d-flex gap-3">
+
+                        <img
+                            src="./pics/puppies.webp"
+                            alt=""
+                            class="img-fluid rounded-circle picture-size"
+                        />
+
+                    </div>
+                </div>
+            </div>
+
+            <!---->
+
+            <div class="col-md-4">
+                <div class="card mb-3">
+                    <div class="d-flex gap-3">
+
+                        <img
+                            src="./pics/Cat.jpg"
+                            alt=""
+                            class="img-fluid rounded-circle picture-size"
+                        />
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/darkmodetoggle.js"></script>
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>
